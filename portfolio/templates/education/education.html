@@ -1,0 +1,210 @@
+{% load static %}
+
+<section
+    id="education"
+    class="education-section relative isolate min-h-screen
+           overflow-hidden bg-[#f7fbff] text-slate-900"
+>
+
+    <!-- Animated Background -->
+    <div class="education-grid" aria-hidden="true"></div>
+    <div class="education-glow" aria-hidden="true"></div>
+
+    <!-- Curved Lines -->
+    <svg
+        class="education-waves"
+        viewBox="0 0 1440 900"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+    >
+        <path d="M-100 150 C300 -50 600 400 1050 130 S1500 50 1600 180"/>
+        <path d="M-100 450 C350 250 650 700 1100 400 S1500 300 1600 450"/>
+        <path d="M-100 750 C300 550 700 1000 1150 700 S1500 650 1600 750"/>
+    </svg>
+
+    <!-- Main Content -->
+    <div class="relative z-10 mx-auto max-w-7xl px-6 py-28 md:px-12 lg:py-36">
+
+        <!-- Heading -->
+        <div class="education-reveal mb-20">
+
+            <h2 class="text-5xl font-black uppercase
+                       tracking-tight md:text-7xl lg:text-8xl">
+                Education
+            </h2>
+
+            <p class="mt-6 max-w-xl text-base leading-8 text-slate-600">
+                My academic journey, from foundational education
+                to my current university studies.
+            </p>
+
+        </div>
+
+        <!-- Timeline -->
+        <div class="education-timeline relative">
+
+            <!-- Animated Vertical Line -->
+            <div class="education-timeline-line"></div>
+
+            <!-- UNIVERSITY -->
+            <article class="education-item education-reveal">
+
+                <div class="education-date">
+                    <span class="education-year">2025 — Present</span>
+                    <span class="education-step">EDUCATION 01</span>
+                </div>
+
+                <div class="education-node">
+                    <img 
+                        src="{% static 'images/LOGO_BBU.png' %}"
+                        alt="Hai Sokheng"
+                        class="h-full w-full object-scale-down">
+                </div>
+
+                <div class="education-card">
+
+                    <div class="education-card-header">
+                        <span class="education-status education-status-active">
+                            ● Currently Studying
+                        </span>
+
+                        <span class="education-location">
+                            Battambang, Cambodia
+                        </span>
+                    </div>
+
+                    <h3>
+                        Build Bright University
+                    </h3>
+
+                    <p class="education-institution">
+                        University Student
+                    </p>
+
+                    <div class="education-divider"></div>
+
+                    <p class="education-description">
+                        Currently studying at Build Bright University,
+                        Battambang Campus.
+                    </p>
+
+                    <div class="education-tags">
+                        <span>Year 2</span>
+                        <span>Semester 2</span>
+                        <span>2025 — Present</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- HIGH SCHOOL -->
+            <article class="education-item education-reveal">
+
+                <div class="education-date">
+                    <span class="education-year">2024 — 2025</span>
+                    <span class="education-step">EDUCATION 02</span>
+                </div>
+
+                <div class="education-node">
+                    <img 
+                        src="{% static 'images/MOE.png' %}"
+                        alt="Hai Sokheng"
+                        class="h-full w-full object-scale-down">
+                </div>
+
+                <div class="education-card">
+
+                    <div class="education-card-header">
+                        <span class="education-status">
+                            ● High School Certificate
+                        </span>
+
+                        <span class="education-location">
+                            Cambodia
+                        </span>
+                    </div>
+
+                    <h3>
+                        Hun Sen Boeng Kantuot
+                        10 Makara Senior High School
+                    </h3>
+
+                    <p class="education-institution">
+                        Senior High School
+                    </p>
+
+                    <div class="education-divider"></div>
+
+                    <p class="education-description">
+                        Completed senior high school education
+                        and obtained a High School Certificate.
+                    </p>
+
+                    <div class="education-tags">
+                        <span>High School</span>
+                        <span>Certificate</span>
+                        <span>2024 — 2025</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- JUNIOR HIGH SCHOOL -->
+            <article class="education-item education-reveal">
+
+                <div class="education-date">
+                    <span class="education-year">2021 — 2022</span>
+                    <span class="education-step">EDUCATION 03</span>
+                </div>
+
+                <div class="education-node">
+                    <img 
+                        src="{% static 'images/MOE.png' %}"
+                        alt="Hai Sokheng"
+                        class="h-full w-full object-scale-down">
+                </div>
+
+                <div class="education-card">
+
+                    <div class="education-card-header">
+                        <span class="education-status">
+                            ● Completed
+                        </span>
+
+                        <span class="education-location">
+                            Cambodia
+                        </span>
+                    </div>
+
+                    <h3>
+                        Thkol Andet Junior High School
+                    </h3>
+
+                    <p class="education-institution">
+                        Junior High School
+                    </p>
+
+                    <div class="education-divider"></div>
+
+                    <p class="education-description">
+                        Completed junior high school education
+                        and continued my academic journey.
+                    </p>
+
+                    <div class="education-tags">
+                        <span>Junior High School</span>
+                        <span>Completed</span>
+                        <span>2021 — 2022</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>

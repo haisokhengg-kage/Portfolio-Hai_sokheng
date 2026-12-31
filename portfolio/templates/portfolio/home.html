@@ -1,0 +1,70 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sokheng Hai | Portfolio</title>
+    <link rel="icon" href="{% static 'images/LOGO.jpg' %}">
+    <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
+    <link rel="stylesheet" href="{% static 'css/skills.css' %}">
+    <link rel="stylesheet" href="{% static 'css/projects.css' %}">
+    <link rel="stylesheet" href="{% static 'css/education.css' %}">
+    <link rel="stylesheet" href="{% static 'css/contact.css' %}">
+
+    <script src="{% static 'js/main.js' %}" defer></script>
+    <script src="{% static 'js/kinetic-grid.js' %}" defer></script>
+    <script src="{% static 'js/infinite-grid.js' %}" defer></script>
+    <script src="{% static 'js/projects.js' %}" defer></script>
+    <script src="{% static 'js/education.js' %}" defer></script>
+    <script src="{% static 'js/contact.js' %}" defer></script>
+
+</head>
+
+<body>
+    
+    {% include 'navbar/navbar.html' %}
+    <main class="portfolio-background" id="portfolio">
+
+        <!-- Live Animated Background -->
+        <div class="aurora">
+            <div class="aurora-blob aurora-purple"></div>
+            <div class="aurora-blob aurora-blue"></div>
+            <div class="aurora-blob aurora-cyan"></div>
+            <div class="background-grid"></div>
+            <div class="mouse-glow" id="mouseGlow"></div>
+        </div>
+
+        <!-- Main Content -->
+        
+        <!-- Hero -->
+        {% include 'hero/hero.html' %}
+
+        <!-- About -->
+        {% include 'about/about.html' %}
+
+        <!-- Skills -->
+        {% include 'skills/skills.html' %}
+
+        <!-- Projects -->
+        {% include 'projects/projects.html' %}
+
+        <!-- Education -->
+        {% include 'education/education.html' %}
+
+        <!-- contact -->
+        {% include 'contact/contact.html' %}
+
+    </main>
+
+    <div class="custom-cursor-dot" id="cursorDot"></div>
+    <div class="custom-cursor-ring" id="cursorRing"></div>
+    
+
+</body>
+</html>

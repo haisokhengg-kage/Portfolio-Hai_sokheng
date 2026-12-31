@@ -1,0 +1,205 @@
+{% load static %}
+
+<section
+    id="projects"
+    class="projects-section relative isolate min-h-screen
+           overflow-hidden bg-[#080d1c] text-white"
+>
+
+    <!-- Animated Grid Background -->
+    <div class="projects-grid" aria-hidden="true"></div>
+
+    <!-- Moving Light Lines -->
+    <div class="projects-light-line line-horizontal" aria-hidden="true"></div>
+    <div class="projects-light-line line-vertical" aria-hidden="true"></div>
+
+    <!-- Background Glow -->
+    <div class="projects-glow projects-glow-cyan" aria-hidden="true"></div>
+    <div class="projects-glow projects-glow-purple" aria-hidden="true"></div>
+
+    <!-- Mouse Spotlight -->
+    <div class="projects-spotlight" aria-hidden="true"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 mx-auto max-w-7xl px-6 py-28 md:px-12 lg:py-36">
+
+        <!-- Heading -->
+        <div class="project-reveal max-w-4xl">
+
+            <h2 class="text-5xl font-black tracking-tight
+                       md:text-7xl lg:text-8xl">
+
+                <span class="block text-cyan-400">
+                    Projects
+                </span>
+
+            </h2>
+
+            <p class="mt-6 max-w-2xl text-base leading-8 text-slate-400">
+                A collection of projects where I explore
+                web development, solve problems and turn
+                ideas into functional digital experiences.
+            </p>
+
+        </div>
+
+        <!-- Featured Project -->
+        <article class="project-reveal project-feature mt-20">
+
+            <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
+
+                <!-- LEFT: Project Preview -->
+                <div class="project-preview">
+
+                    <div class="project-browser">
+
+                        <!-- Browser Header -->
+                        <div class="project-browser-header">
+
+                            <div class="flex gap-2">
+                                <span class="browser-dot bg-red-400"></span>
+                                <span class="browser-dot bg-yellow-400"></span>
+                                <span class="browser-dot bg-green-400"></span>
+                            </div>
+
+                            <span class="font-mono text-[10px] text-slate-400">
+                                NOVACODE / LIVE PREVIEW
+                            </span>
+
+                        </div>
+
+                        <!-- Screenshot -->
+                        <div class="project-image-wrapper">
+
+                            <img
+                                src="{% static 'images/novacode-preview.png' %}"
+                                alt="NOVACODE website screenshot"
+                                class="project-image"
+                                loading="lazy"
+                            >
+
+                            <a
+                                href="https://novacode-080e.onrender.com/index"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-image-overlay"
+                                aria-label="Open NOVACODE live website"
+                            >
+                                <span>Visit Website ↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Project Footer -->
+                    <div class="mt-5 flex items-center justify-between">
+
+                        <span class="font-mono text-xs uppercase
+                                     tracking-widest text-slate-500">
+                            Featured Project / 001
+                        </span>
+
+                        <span class="flex items-center gap-2
+                                     font-mono text-xs text-emerald-400">
+                            <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+                            Live Website
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT: Project Details -->
+                <div class="project-details">
+
+                    <div class="mb-6 flex flex-wrap items-center gap-4">
+
+                        <span class="font-mono text-xs font-bold
+                                     uppercase tracking-widest text-cyan-400">
+                            Project 01
+                        </span>
+
+                        <span class="rounded-md border border-cyan-400/20
+                                     bg-cyan-400/10 px-3 py-1
+                                     font-mono text-[10px] uppercase
+                                     tracking-wider text-cyan-300">
+                            Full-Stack Web Application
+                        </span>
+
+                    </div>
+
+                    <div class="mb-7 h-px w-full bg-white/10"></div>
+
+                    <h3 class="text-4xl font-black uppercase
+                               tracking-tight md:text-5xl">
+                        NOVACODE<span class="text-cyan-400">.</span>
+                    </h3>
+
+                    <p class="mt-5 font-mono text-sm font-semibold text-cyan-400">
+                        Python / Django / Modern Web Development
+                    </p>
+
+                    <p class="mt-6 max-w-xl text-base leading-8 text-slate-400">
+                        NOVACODE is a web development project built
+                        using Django and modern frontend technologies.
+                        It brings together backend functionality,
+                        responsive design and database integration.
+                    </p>
+
+                    <!-- Technology Stack -->
+                    <div class="mt-8">
+
+                        <p class="mb-4 font-mono text-xs font-bold
+                                  uppercase tracking-widest text-slate-500">
+                            Technologies Used
+                        </p>
+
+                        <div class="flex flex-wrap gap-2">
+
+                            <span class="project-tech">Python</span>
+                            <span class="project-tech">Django</span>
+                            <span class="project-tech">HTML5</span>
+                            <span class="project-tech">CSS3</span>
+                            <span class="project-tech">JavaScript</span>
+                            <span class="project-tech">Tailwind CSS</span>
+                            <span class="project-tech">SQLite / PostgreSQL</span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="mt-10 flex flex-wrap gap-3">
+
+                        <a
+                            href="https://novacode-080e.onrender.com/index"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-btn-primary"
+                        >
+                            Live Demo
+                            <span>↗</span>
+                        </a>
+
+                        <a
+                            href="https://github.com/haisokhengg-kage"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-btn-secondary"
+                        >
+                            GitHub Profile
+                            <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>

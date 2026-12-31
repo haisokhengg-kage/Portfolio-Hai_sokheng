@@ -1,0 +1,102 @@
+{% load static %}
+
+<section id="home"
+    class="relative z-10 flex min-h-screen flex-col justify-center px-6 pt-32 pb-12 md:px-16 lg:px-24">
+
+    <div class="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 lg:grid-cols-2">
+
+        <!-- LEFT: Name -->
+        <div class="relative">
+
+            <div class="hero-label mb-8 flex items-center gap-3">
+                <span class="h-2 w-2 rounded-full bg-violet-600"></span>
+
+                <span class="text-xs font-semibold uppercase tracking-[0.3em] text-slate-500">
+                    Personal Portfolio
+                </span>
+            </div>
+
+            <h1 class="font-black uppercase leading-[0.85] tracking-[-0.075em]">
+
+                <span class="hero-hai block text-[clamp(5rem,12vw,10rem)] text-slate-400/80">
+                    HAI
+                </span>
+
+                <span class="hero-sokheng block text-[clamp(4rem,10vw,7rem)] text-slate-900">
+                    SOKHENG
+                </span>
+
+            </h1>
+
+            <div class="mt-10 flex items-center gap-3">
+                <span class="h-2 w-2"></span>
+
+                <p class="hero-subtitle font-mono text-xs font-bold uppercase tracking-[0.15em] text-slate-800 md:text-sm">
+                    STUDENT AT BBU BTB
+                </p>
+            </div>
+
+        </div>
+
+        <!-- RIGHT: Profile Image -->
+        <div class="relative flex items-center justify-center">
+
+            <!-- Decorative Circle -->
+            <div class="absolute h-[320px] w-[320px] rounded-full
+                        border border-violet-200/70
+                        md:h-[450px] md:w-[450px]">
+            </div>
+
+            <div class="absolute h-[270px] w-[270px] rounded-full
+                        border border-dashed border-sky-200
+                        md:h-[390px] md:w-[390px]">
+            </div>
+
+            <!-- Profile Image -->
+            <div class="hero-profile relative z-10 flex h-[300px] w-[300px]
+                        items-end justify-center overflow-hidden rounded-full
+                        bg-gradient-to-br from-violet-100/60 to-sky-100/60
+                        shadow-2xl shadow-violet-200/30
+                        md:h-[400px] md:w-[400px]">
+
+                <img
+                    src="{% static 'images/profile.png' %}"
+                    alt="Hai Sokheng"
+                    class="h-full w-full object-scale-down"
+                >
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bottom Information -->
+    <div class="hero-bottom mx-auto mt-20 flex w-full max-w-7xl
+            flex-col gap-6 border-t border-slate-300/60
+            pt-6 md:flex-row md:items-end md:justify-between">
+
+        <!-- Location -->
+        <div class="space-y-2 font-mono text-xs uppercase tracking-wider text-slate-600">
+
+            <p>⌖ Battambang, Cambodia</p>
+
+            <p>✦ Student at Build Bright University</p>
+
+            <p>⌘ Django · JavaScript · Tailwind CSS</p>
+
+        </div>
+
+        <!-- Explore Button -->
+        <a href="#projects"
+        class="hero-button inline-flex w-fit items-center gap-4
+                bg-slate-900 px-7 py-4 text-xs font-bold
+                uppercase tracking-widest text-white
+                transition-all duration-300 hover:-translate-y-1
+                hover:bg-violet-600">
+            Explore Projects <span>↗</span>
+        </a>
+
+    </div>
+
+</section>

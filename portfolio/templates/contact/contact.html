@@ -1,0 +1,170 @@
+
+{% load static %}
+
+<section class="contact-section" id="contact">
+
+    <!-- Animated Background -->
+    <div class="contact-grid"></div>
+    <div class="contact-glow"></div>
+    <div class="contact-noise"></div>
+
+    <div class="contact-container">
+
+        <!-- Header -->
+        <div class="contact-header">
+
+            <div class="contact-topline">
+                <span class="status-dot"></span>
+                <span class="eyebrow">GET IN TOUCH</span>
+                <span class="header-divider">•</span>
+                <span class="location-text">LET'S CONNECT</span>
+            </div>
+
+            <div class="contact-heading-row ">
+                <h2>
+                    CONTACT ME
+                    <span>WITH.</span>
+                </h2>
+
+                <div class="availability">
+                    <span class="availability-dot"></span>
+                    OPEN TO COLLABORATION
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Email Card -->
+        <div class="email-card">
+
+            <div class="email-left">
+
+                <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="5" width="18" height="14"
+                              rx="3" stroke="currentColor"
+                              stroke-width="1.7"/>
+                        <path d="m4 7 8 6 8-6"
+                              stroke="currentColor"
+                              stroke-width="1.7"
+                              stroke-linecap="round"/>
+                    </svg>
+                </div>
+
+                <div class="email-info">
+                    <span class="card-label">DIRECT INBOX</span>
+                    <h3>haisokhengg@gmail.com</h3>
+                </div>
+
+            </div>
+
+            <div class="email-actions">
+                <button class="copy-btn" id="copyEmail">
+                    <span>▢</span> COPY ADDRESS
+                </button>
+
+                <a href="mailto:haisokhengg@gmail.com"
+                   class="send-btn">
+                    SEND MAIL ↗
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Social Cards -->
+        <div class="social-grid">
+
+            <!-- Telegram -->
+            <a href="https://t.me/xin_hao1"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-card">
+
+                <div class="social-icon telegram-icon">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="m21 3-7.2 18-3.8-7.1L3 10.2 21 3Z"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linejoin="round"/>
+                        <path d="m10 13.9 5.2-5.2"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"/>
+                    </svg>
+                </div>
+
+                <div class="social-info">
+                    <span class="card-label">TELEGRAM</span>
+                    <h3>t.me/xin_hao1</h3>
+                </div>
+
+                <span class="external-icon">↗</span>
+
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/haisokhengg-kage"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-card">
+
+                <div class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M9 19c-4.3 1.4-4.3-2.4-6-3m12 6v-3.9
+                                 c0-1.1.1-1.5-.5-2.1
+                                 3.3-.4 6.8-1.6 6.8-7.3
+                                 0-1.6-.6-2.9-1.6-3.9
+                                 .2-.4.7-2-.2-3.8
+                                 0 0-1.3-.4-4.1 1.5
+                                 a14 14 0 0 0-7.5 0
+                                 C5.1.6 3.8 1 3.8 1
+                                 3 2.8 3.5 4.4 3.7 4.8
+                                 2.7 5.8 2.1 7.1 2.1 8.7
+                                 c0 5.7 3.5 6.9 6.8 7.3
+                                 -.5.5-.5 1-.5 2.1V22"
+                              stroke="currentColor"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                    </svg>
+                </div>
+
+                <div class="social-info">
+                    <span class="card-label">GITHUB</span>
+                    <h3>haisokhengg-kage</h3>
+                </div>
+
+                <span class="external-icon">↗</span>
+
+            </a>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="contact-footer">
+
+            <div class="footer-left">
+                <strong>HAI SOKHENG</strong>
+                <span>•</span>
+                <span>Battambang, Cambodia</span>
+                <span>•</span>
+                <span>© 2026</span>
+            </div>
+
+            <a href="#home" class="back-top">
+                BACK TO TOP ↑
+            </a>
+
+        </footer>
+
+    </div>
+
+    <!-- Copy Notification -->
+    <div class="copy-toast" id="copyToast">
+        <span>✓</span> Email copied successfully!
+    </div>
+
+</section>
+
+<link rel="stylesheet" href="{% static 'portfolio/css/contact.css' %}">
+<script src="{% static 'portfolio/js/contact.js' %}" defer></script>
